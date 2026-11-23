@@ -1,60 +1,10 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "sources": {
-  "necc": "ok (7)",
-  "sniec": "ok (29)"
+  "necc": "ok (4)",
+  "sniec": "ok (25)"
  },
  "exhibitions": [
-  {
-   "id": "sniec-2807",
-   "name_zh": "上海国际车用空调及冷藏技术展览会",
-   "name_en": "Shanghai International Automotive Air Conditioning and Refrigeration Technology Exhibition",
-   "start": "2026-11-16",
-   "end": "2026-11-18",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "http://autocoolexpo.com/",
-   "source": "sniec",
-   "category": "auto"
-  },
-  {
-   "id": "sniec-2808",
-   "name_zh": "包装世界（上海）博览会",
-   "name_en": "Interpack China 2026",
-   "start": "2026-11-16",
-   "end": "2026-11-18",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.interpack-cn.com",
-   "source": "sniec",
-   "category": "logistics"
-  },
-  {
-   "id": "sniec-2806",
-   "name_zh": "慕尼黑上海分析生化展",
-   "name_en": "Analytica China",
-   "start": "2026-11-16",
-   "end": "2026-11-18",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.analyticachina.com.cn/cn/analytica-China-2026",
-   "source": "sniec",
-   "category": "medical"
-  },
-  {
-   "id": "necc-55db1d14d0",
-   "name_zh": "第七届长三角国际文化产业博览会",
-   "start": "2026-11-19",
-   "end": "2026-11-22",
-   "city": "shanghai",
-   "venue_zh": "国家会展中心（上海）",
-   "venue_en": "National Exhibition and Convention Center (Shanghai)",
-   "source": "necc",
-   "category": "culture"
-  },
   {
    "id": "necc-5685381065",
    "name_zh": "2026中国国际纺织机械展览会暨ITMA亚洲展览会",
@@ -66,28 +16,6 @@
    "url": "https://www.citme.com.cn",
    "source": "necc",
    "category": "machinery"
-  },
-  {
-   "id": "necc-be16c470a8",
-   "name_zh": "2026虹桥国际科技周",
-   "start": "2026-11-20",
-   "end": "2026-11-22",
-   "city": "shanghai",
-   "venue_zh": "国家会展中心（上海）",
-   "venue_en": "National Exhibition and Convention Center (Shanghai)",
-   "source": "necc",
-   "category": "tech"
-  },
-  {
-   "id": "necc-eab545dc12",
-   "name_zh": "2026WEPLAY文化展",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "city": "shanghai",
-   "venue_zh": "国家会展中心（上海）",
-   "venue_en": "National Exhibition and Convention Center (Shanghai)",
-   "source": "necc",
-   "category": "culture"
   },
   {
    "id": "sniec-2809",
@@ -267,19 +195,6 @@
    "url": "https://www.cbcte.com",
    "source": "sniec",
    "category": "energy"
-  },
-  {
-   "id": "sniec-2953",
-   "name_zh": "2026上海国际超节点产业链展览会",
-   "name_en": "2026 Shanghai International Supernode Industry Chain Exhibition",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "http://www.spod-expo.com",
-   "source": "sniec",
-   "category": "tech"
   },
   {
    "id": "necc-a96977e6ed",
