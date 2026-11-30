@@ -1,47 +1,10 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "sources": {
-  "necc": "ok (4)",
-  "sniec": "ok (25)"
+  "necc": "ok (3)",
+  "sniec": "ok (17)"
  },
  "exhibitions": [
-  {
-   "id": "necc-5685381065",
-   "name_zh": "2026中国国际纺织机械展览会暨ITMA亚洲展览会",
-   "start": "2026-11-20",
-   "end": "2026-11-24",
-   "city": "shanghai",
-   "venue_zh": "国家会展中心（上海）",
-   "venue_en": "National Exhibition and Convention Center (Shanghai)",
-   "url": "https://www.citme.com.cn",
-   "source": "necc",
-   "category": "machinery"
-  },
-  {
-   "id": "sniec-2809",
-   "name_zh": "中国国际工程机械、建筑机械、矿山机械、工程车辆及设备博览会",
-   "name_en": "Bauma China",
-   "start": "2026-11-24",
-   "end": "2026-11-27",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://bauma-china.com/en/",
-   "source": "sniec",
-   "name_ar": "معرض شنغهاي الدولي لآليات ومعدات البناء — bauma CHINA 2026",
-   "category": "machinery"
-  },
-  {
-   "name_zh": "第二十八届中国国际高新技术成果交易会",
-   "name_ar": "معرض الصين الدولي الـ28 للتقنيات المتقدمة والابتكار",
-   "start": "2026-11-26",
-   "end": "2026-11-28",
-   "city": "shenzhen",
-   "venue_zh": "深圳国际会展中心（宝安新馆）",
-   "category": "tech",
-   "id": "manual-2026-11-26-18深圳",
-   "source": "manual"
-  },
   {
    "id": "necc-7b48a2f280",
    "name_zh": "2026上海国际汽车配件、维修检测诊断设备及服务用品展览会",
@@ -208,22 +171,9 @@
    "category": "machinery"
   },
   {
-   "id": "sniec-2941",
-   "name_zh": "2026全球消费电子展览会",
-   "name_en": "2026 Global Consumer Electronics Expo",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.gcezhan.com",
-   "source": "sniec",
-   "category": "electronics"
-  },
-  {
    "id": "sniec-2940",
-   "name_zh": "2026全球物联网大会",
-   "name_en": "2026 Global Internet of Things Conference",
+   "name_zh": "2026全球物联网大会/2026全球消费电子展览会",
+   "name_en": "2026 Global Internet of Things Conference/2026 Global Consumer Electronics Expo",
    "start": "2026-12-09",
    "end": "2026-12-11",
    "city": "shanghai",
@@ -231,20 +181,7 @@
    "venue_en": "Shanghai New International Expo Centre",
    "url": "https://www.giotexpo.com",
    "source": "sniec",
-   "category": "tech"
-  },
-  {
-   "id": "sniec-2810",
-   "name_zh": "2026第8届上海国际数据中心液冷技术展览会",
-   "name_en": "8th Shanghai International Data Center Liquid Cooling Technology Exhibition 2026",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "http://www.lcs-expo.com",
-   "source": "sniec",
-   "category": "tech"
+   "category": "electronics"
   },
   {
    "id": "sniec-2912",
@@ -260,35 +197,9 @@
    "category": "machinery"
   },
   {
-   "id": "sniec-2919",
-   "name_zh": "上海国际垃圾焚烧发电暨固废处理技术展览会",
-   "name_en": "The Shanghai Waste Incineration Power Generation Exhibition",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.wipgshow.com",
-   "source": "sniec",
-   "category": "energy"
-  },
-  {
-   "id": "sniec-2960",
-   "name_zh": "上海国际热泵精馏展览会",
-   "name_en": "Shanghai International Exhibition on the Heat Pump Distillation",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.hpdexpo.com",
-   "source": "sniec",
-   "category": "machinery"
-  },
-  {
    "id": "sniec-2918",
-   "name_zh": "上海国际蒸发及结晶技术设备展览会",
-   "name_en": "Shanghai Evaporation & Crystallization Technology & Equipment Exhibition",
+   "name_zh": "上海国际蒸发及结晶技术设备展览会/上海国际垃圾焚烧发电暨固废处理技术展览会/上海废弃物处理及资源利用展览会/上海国际热泵精馏展览会",
+   "name_en": "Shanghai Evaporation & Crystallization Technology & Equipment Exhibition/The Shanghai Waste Incineration Power Generation Exhibition/Shanghai Waste Treatme/Shanghai International Exhibition on the Heat Pump Distillationnt & Resource Utilization Exhibition/",
    "start": "2026-12-09",
    "end": "2026-12-11",
    "city": "shanghai",
@@ -296,46 +207,7 @@
    "venue_en": "Shanghai New International Expo Centre",
    "url": "https://www.shecexpo.com",
    "source": "sniec",
-   "category": "machinery"
-  },
-  {
-   "id": "sniec-2920",
-   "name_zh": "上海废弃物处理及资源利用展览会",
-   "name_en": "Shanghai Waste Treatment & Resource Utilization Exhibition",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.irreexpo.com",
-   "source": "sniec",
-   "category": "tech"
-  },
-  {
-   "id": "sniec-2924",
-   "name_zh": "上海洁净技术与设备展览会",
-   "name_en": "Shanghai Clean technology and Equipment Exhibition",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.scte-cn.com",
-   "source": "sniec",
-   "category": "machinery"
-  },
-  {
-   "id": "sniec-2922",
-   "name_zh": "亚洲绿色工厂设计、建设及厂务大会暨展览会",
-   "name_en": "Asia Green Factory Design, Construction & Facility Conference & Exhibition",
-   "start": "2026-12-09",
-   "end": "2026-12-11",
-   "city": "shanghai",
-   "venue_zh": "上海新国际博览中心",
-   "venue_en": "Shanghai New International Expo Centre",
-   "url": "https://www.gfc-asia.com",
-   "source": "sniec",
-   "category": "machinery"
+   "category": "energy"
   },
   {
    "id": "sniec-2925",
@@ -352,8 +224,8 @@
   },
   {
    "id": "sniec-2829",
-   "name_zh": "第17届上海国际热管理材料技术博览会",
-   "name_en": "17th Shanghai International Thermal Management Materials Technology Expo 2026",
+   "name_zh": "第17届上海国际热管理材料技术博览会/第8届上海国际数据中心液冷技术展览会",
+   "name_en": "17th Shanghai International Thermal Management Materials Technology Expo 2026/8th Shanghai International Data Center Liquid Cooling Technology Exhibition 2026",
    "start": "2026-12-09",
    "end": "2026-12-11",
    "city": "shanghai",
@@ -378,8 +250,8 @@
   },
   {
    "id": "sniec-2921",
-   "name_zh": "第23届亚洲保温展",
-   "name_en": "23 th Asia Thermal Insulation Material and Energy-saving Technology Exhibition",
+   "name_zh": "第23届亚洲保温展/亚洲绿色工厂设计、建设及厂务大会暨展览会/上海洁净技术与设备展览会",
+   "name_en": "23 th Asia Thermal Insulation Material and Energy-saving Technology Exhibition/Asia Green Factory Design, Construction & Facility Conference & Exhibition/Shanghai Clean technology and Equipment Exhibition",
    "start": "2026-12-09",
    "end": "2026-12-11",
    "city": "shanghai",
